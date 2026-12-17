@@ -1,6 +1,6 @@
 # Link Deck
 <p align="center">
-  <a href="https://github.com/NhatKyAnhPhan/LinkDeck/releases/download/v1.0.1/Link.Deck-1.0.1-Setup.exe">
+  <a href="https://github.com/NhatKyAnhPhan/LinkDeck/releases/download/v1.1.1/Link.Deck-1.1.1-Setup.exe">
     <img src="assets/nuttai.svg" alt="Tải Link Deck APK cho Android" width="310">
   </a>
 </p>
